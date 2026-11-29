@@ -278,12 +278,5 @@
         "verdict": "WRONG_ANSWER",
         "creationTimeSeconds": 1795166470,
         "problem": "546C"
-    },
-    {
-        "handle": "nqhuy1405",
-        "name": "Nguyễn Quang Huy",
-        "verdict": "OK",
-        "creationTimeSeconds": 1795096953,
-        "problem": "1493A"
     }
 ]
