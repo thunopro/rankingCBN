@@ -3,6 +3,20 @@
         "handle": "nqhuy1405",
         "name": "Nguyễn Quang Huy",
         "verdict": "OK",
+        "creationTimeSeconds": 1796700445,
+        "problem": "665C"
+    },
+    {
+        "handle": "nqhuy1405",
+        "name": "Nguyễn Quang Huy",
+        "verdict": "OK",
+        "creationTimeSeconds": 1796699624,
+        "problem": "343B"
+    },
+    {
+        "handle": "nqhuy1405",
+        "name": "Nguyễn Quang Huy",
+        "verdict": "OK",
         "creationTimeSeconds": 1796632139,
         "problem": "2285C"
     },
@@ -173,20 +187,6 @@
         "verdict": "WRONG_ANSWER",
         "creationTimeSeconds": 1795919088,
         "problem": "2292F"
-    },
-    {
-        "handle": "nqhuy1405",
-        "name": "Nguyễn Quang Huy",
-        "verdict": "OK",
-        "creationTimeSeconds": 1795832687,
-        "problem": "2292E"
-    },
-    {
-        "handle": "nqhuy1405",
-        "name": "Nguyễn Quang Huy",
-        "verdict": "OK",
-        "creationTimeSeconds": 1795831831,
-        "problem": "5C"
     },
     {
         "handle": "TUANDUNGK32CBN",
