@@ -2,6 +2,27 @@
     {
         "handle": "nqhuy1405",
         "name": "Nguyễn Quang Huy",
+        "verdict": "TIME_LIMIT_EXCEEDED",
+        "creationTimeSeconds": 1797607866,
+        "problem": "2293E"
+    },
+    {
+        "handle": "nqhuy1405",
+        "name": "Nguyễn Quang Huy",
+        "verdict": "RUNTIME_ERROR",
+        "creationTimeSeconds": 1797607503,
+        "problem": "2293E"
+    },
+    {
+        "handle": "nqhuy1405",
+        "name": "Nguyễn Quang Huy",
+        "verdict": "COMPILATION_ERROR",
+        "creationTimeSeconds": 1797587514,
+        "problem": "2297E"
+    },
+    {
+        "handle": "nqhuy1405",
+        "name": "Nguyễn Quang Huy",
         "verdict": "OK",
         "creationTimeSeconds": 1797511053,
         "problem": "2297D1"
@@ -481,5 +502,19 @@
         "verdict": "WRONG_ANSWER",
         "creationTimeSeconds": 1796787330,
         "problem": "2285D"
+    },
+    {
+        "handle": "thnhann",
+        "name": "Nguyễn Thiện Nhân",
+        "verdict": "OK",
+        "creationTimeSeconds": 1797566801,
+        "problem": "997E"
+    },
+    {
+        "handle": "thnhann",
+        "name": "Nguyễn Thiện Nhân",
+        "verdict": "WRONG_ANSWER",
+        "creationTimeSeconds": 1797566684,
+        "problem": "997E"
     }
 ]
