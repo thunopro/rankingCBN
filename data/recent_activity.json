@@ -159,19 +159,5 @@
         "verdict": "COMPILATION_ERROR",
         "creationTimeSeconds": 1797587514,
         "problem": "2297E"
-    },
-    {
-        "handle": "thnhann",
-        "name": "Nguyễn Thiện Nhân",
-        "verdict": "OK",
-        "creationTimeSeconds": 1797566801,
-        "problem": "997E"
-    },
-    {
-        "handle": "thnhann",
-        "name": "Nguyễn Thiện Nhân",
-        "verdict": "WRONG_ANSWER",
-        "creationTimeSeconds": 1797566684,
-        "problem": "997E"
     }
 ]
